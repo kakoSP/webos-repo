@@ -12,12 +12,12 @@
         "iconUri": "https://raw.githubusercontent.com/NuvioMedia/NuvioTVSmart/main/assets/largeIcon.png",
         "sourceUrl": "https://github.com/NuvioMedia/NuvioTVSmart",
         "rootRequired": false,
-        "version": "1.5.2",
-        "ipkUrl": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.5.2/NuvioTV-webOS-1.5.2.ipk",
+        "version": "1.5.3",
+        "ipkUrl": "https://github.com/NuvioMedia/NuvioTVSmart/releases/download/1.5.3/NuvioTV-webOS-1.5.3.ipk",
         "ipkHash": {
-          "sha256": "8bc4f2bdf515a5fa410510200e2f81d223ff87703e516f19d11ee5c12637d093"
+          "sha256": "4b74228120f2baaf7c401bc6d4decff1bc3a54cd0157ddcbbe8ef325d34b3900"
         },
-        "ipkSize": 8565338
+        "ipkSize": 8575676
       }
     }
   ]
